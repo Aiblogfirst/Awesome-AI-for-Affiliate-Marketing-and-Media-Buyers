@@ -23,6 +23,7 @@ This list is a summary of the in-depth guide found on AI Blog First. For a compl
 ### Video & Productivity
 *   **Synthesia:** Creates professional videos from text with realistic AI avatars.
 *   **Pictory.ai:** Instantly turns blog posts and other long-form content into videos.
+*   **[videos.social](https://videos.social/?utm_source=aiblogfirst-affiliate-marketing&utm_medium=directory&utm_campaign=listing-wave-d):** Turns blog posts, PDFs, and prompts into editable faceless videos. Start free — 1 render included. Packs from $10. 1 credit = 1 render.
 *   **Zebracat:** Generates viral videos for social media platforms like TikTok and Instagram.
 *   **Notion AI:** An all-in-one workspace to organize your entire marketing strategy.
 
